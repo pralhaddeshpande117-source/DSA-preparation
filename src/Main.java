@@ -50,20 +50,47 @@ public class Main {
         System.out.println("Number of odd numbers : "+odd);
 
         //reverse an array
-        int first=0;
-        int last=arr.length-1;
-//        System.out.println(last);
-       while(first<last){
-            int temp=arr2[first];
-            arr2[first]=arr2[last];
-            arr2[last]=temp;
-            first++;
-            last--;
+        System.out.println();
+        int [] arr3 = {1,2,3,4,5};
+        int start=0;
+        int end=arr3.length-1;
+        while(start<end){
+            int temp=arr3[start];
+            arr3[start]=arr3[end];
+            arr3[end]=temp;
+            start++;
+            end--;
         }
-        System.out.println("Reversed array : ");
-        for(int i=0;i<arr2.length;i++){
-            System.out.print(arr2[i] + " ");
+        System.out.println("Reversed array is : ");
+        for(int i=0;i<arr3.length;i++){
+            System.out.print(arr3[i]+" ");
         }
+        System.out.println();
+
+//        //Second largest element without sorting
+//        int [] secarr = {2,4,7,1,9};
+//        int max=secarr[0];
+//        for(int i=0;i<secarr.length;i++){
+//            if(arr[i]>max){
+//                max=arr[i];
+//            }
+//            if()
+//        }
+
+        //linear search
+        int[]seararr={2,4,5,7,8,9};
+        int key=5;
+        int flag=0;
+        for(int i=0;i<seararr.length;i++){
+            if(seararr[i]==key){
+                System.out.println("Element found at index : "+i);
+                flag=1;
+            }
+            if(flag==0){
+                System.out.println("Element not found.");
+            }
+        }
+
 
     }
 }
